@@ -1,0 +1,8 @@
+[01m[K/home/lee/ag95/src/dh_ag95_gripper_ros2/dh_gripper_driver/src/default_driver.cpp:[m[K In member function ‘[01m[Kstd::vector<unsigned char> dh_gripper_driver::DefaultDriver::create_read_command(uint16_t, uint8_t)[m[K’:
+[01m[K/home/lee/ag95/src/dh_ag95_gripper_ros2/dh_gripper_driver/src/default_driver.cpp:197:83:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knum_registers[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  197 | std::vector<uint8_t> DefaultDriver::create_read_command(uint16_t address, [01;35m[Kuint8_t num_registers[m[K)
+      |                                                                           [01;35m[K~~~~~~~~^~~~~~~~~~~~~[m[K
+[01m[K/home/lee/ag95/src/dh_ag95_gripper_ros2/dh_gripper_driver/src/default_driver.cpp:[m[K In member function ‘[01m[Kstd::vector<unsigned char> dh_gripper_driver::DefaultDriver::create_write_command(uint16_t, const std::vector<short unsigned int>&)[m[K’:
+[01m[K/home/lee/ag95/src/dh_ag95_gripper_ros2/dh_gripper_driver/src/default_driver.cpp:217:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knum_bytes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  217 |   uint8_t [01;35m[Knum_bytes[m[K = 2 * num_registers;
+      |           [01;35m[K^~~~~~~~~[m[K

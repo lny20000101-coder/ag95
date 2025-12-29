@@ -1,0 +1,66 @@
+[0.202s] Invoking command in '/home/lee/ag95/build/dh_ag95_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake /home/lee/ag95/src/dh_ag95_gripper_ros2/dh_ag95_description -DCMAKE_INSTALL_PREFIX=/home/lee/ag95/install/dh_ag95_description
+[0.598s] -- The C compiler identification is GNU 11.4.0
+[0.896s] -- The CXX compiler identification is GNU 11.4.0
+[0.916s] -- Detecting C compiler ABI info
+[1.148s] -- Detecting C compiler ABI info - done
+[1.161s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.162s] -- Detecting C compile features
+[1.165s] -- Detecting C compile features - done
+[1.170s] -- Detecting CXX compiler ABI info
+[1.373s] -- Detecting CXX compiler ABI info - done
+[1.385s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.385s] -- Detecting CXX compile features
+[1.386s] -- Detecting CXX compile features - done
+[1.445s] -- Found ament_cmake: 1.3.5 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.863s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[2.343s] -- Found ament_lint_auto: 0.12.8 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.637s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.640s] -- Added test 'lint_cmake' to check CMake code style
+[2.645s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.653s] -- Added test 'xmllint' to check XML markup files
+[2.665s] -- Configuring done
+[2.676s] -- Generating done
+[2.678s] -- Build files have been written to: /home/lee/ag95/build/dh_ag95_description
+[2.692s] Invoked command in '/home/lee/ag95/build/dh_ag95_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake /home/lee/ag95/src/dh_ag95_gripper_ros2/dh_ag95_description -DCMAKE_INSTALL_PREFIX=/home/lee/ag95/install/dh_ag95_description
+[2.693s] Invoking command in '/home/lee/ag95/build/dh_ag95_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake --build /home/lee/ag95/build/dh_ag95_description -- -j4 -l4
+[2.834s] Invoked command in '/home/lee/ag95/build/dh_ag95_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake --build /home/lee/ag95/build/dh_ag95_description -- -j4 -l4
+[2.988s] Invoking command in '/home/lee/ag95/build/dh_ag95_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake --install /home/lee/ag95/build/dh_ag95_description
+[3.127s] -- Install configuration: ""
+[3.128s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/launch
+[3.132s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/launch/view_dh_ag95.launch.py
+[3.133s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes
+[3.133s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision
+[3.134s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/finger_pad.stl
+[3.134s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/finger.stl
+[3.135s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/gripper_body.stl
+[3.136s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/outer_knuckle.stl
+[3.141s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/inner_knuckle.stl
+[3.141s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/collision/base_link.stl
+[3.141s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual
+[3.142s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/finger_pad.stl
+[3.144s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/finger.stl
+[3.153s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/gripper_body.stl
+[3.235s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/outer_knuckle.stl
+[3.246s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/inner_knuckle.stl
+[3.257s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/meshes/visual/base_link.stl
+[3.264s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/rviz
+[3.264s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/rviz/view_robot.rviz
+[3.265s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/urdf
+[3.266s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/urdf/dh_ag95.urdf.xacro
+[3.266s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/urdf/dh_ag95_macro.xacro
+[3.270s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/ament_index/resource_index/package_run_dependencies/dh_ag95_description
+[3.275s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/ament_index/resource_index/parent_prefix_path/dh_ag95_description
+[3.278s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/environment/ament_prefix_path.sh
+[3.278s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/environment/ament_prefix_path.dsv
+[3.279s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/environment/path.sh
+[3.279s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/environment/path.dsv
+[3.282s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/local_setup.bash
+[3.282s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/local_setup.sh
+[3.283s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/local_setup.zsh
+[3.283s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/local_setup.dsv
+[3.285s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/package.dsv
+[3.285s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/ament_index/resource_index/packages/dh_ag95_description
+[3.286s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/cmake/dh_ag95_descriptionConfig.cmake
+[3.286s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/cmake/dh_ag95_descriptionConfig-version.cmake
+[3.287s] -- Installing: /home/lee/ag95/install/dh_ag95_description/share/dh_ag95_description/package.xml
+[3.294s] Invoked command in '/home/lee/ag95/build/dh_ag95_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/new_fairino_ws/install/fr_vision:/home/lee/moveit2/install/moveit_configs_utils:/home/lee/moveit2/install/launch_param_builder:/home/lee/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/lee/ros2_control_ws/install/rqt_controller_manager:/home/lee/ros2_control_ws/install/ros2controlcli:/home/lee/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble /usr/bin/cmake --install /home/lee/ag95/build/dh_ag95_description
